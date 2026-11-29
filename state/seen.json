@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T18:57:46.642Z",
+  "updatedAt": "2026-11-29T08:46:57.554Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -41017,7 +41017,7 @@
       }
     },
     "19996787": {
-      "price": 24000,
+      "price": 23750,
       "firstSeenAt": "2026-10-19T13:28:15.142Z",
       "detail": {
         "coordinates": {
@@ -44635,6 +44635,29 @@
           "Tramvay",
           "Dolmuş"
         ]
+      }
+    },
+    "20148873": {
+      "price": 21000,
+      "firstSeenAt": "2026-11-29T08:46:57.554Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.368836149287986,
+          "lng": 36.227708422306655
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "60 m²",
+          "Net": "50 m²"
+        },
+        "transport": []
       }
     }
   }
