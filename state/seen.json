@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T08:23:28.743Z",
+  "updatedAt": "2026-11-30T22:34:25.399Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -26999,7 +26999,7 @@
       }
     },
     "19770044": {
-      "price": 26000,
+      "price": 25000,
       "firstSeenAt": "2026-10-06T15:12:39.735Z",
       "detail": {
         "coordinates": {
@@ -44300,7 +44300,7 @@
       }
     },
     "20130676": {
-      "price": 23000,
+      "price": 22000,
       "firstSeenAt": "2026-11-24T17:44:13.586Z",
       "detail": {
         "coordinates": {
@@ -44702,6 +44702,108 @@
           "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
           "Brüt": "50 m²",
           "Net": "40 m²"
+        },
+        "transport": []
+      }
+    },
+    "20152659": {
+      "price": 2375000,
+      "firstSeenAt": "2026-11-30T22:34:25.399Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.35711563690596,
+          "lng": 36.2254644806319
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "45 m²",
+          "Net": "40 m²"
+        },
+        "transport": [
+          "Anayol",
+          "Hastaneye Yakın",
+          "Tramvay"
+        ]
+      }
+    },
+    "20152704": {
+      "price": 19750,
+      "firstSeenAt": "2026-11-30T22:34:25.399Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.35831445703711,
+          "lng": 36.23071783673995
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "53 m²",
+          "Net": "50 m²"
+        },
+        "transport": []
+      }
+    },
+    "20152923": {
+      "price": 16500,
+      "firstSeenAt": "2026-11-30T22:34:25.399Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.34378078866414,
+          "lng": 36.24769023541378
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Atakent Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "50 m²",
+          "Net": "45 m²"
+        },
+        "transport": [
+          "Caddeye Yakın",
+          "Anayol",
+          "Tramvay",
+          "Dolmuş",
+          "Minibüs"
+        ]
+      }
+    },
+    "20152980": {
+      "price": 19000,
+      "firstSeenAt": "2026-11-30T22:34:25.399Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.3583189246162,
+          "lng": 36.22685719190851
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "57 m²",
+          "Net": "50 m²"
         },
         "transport": []
       }
