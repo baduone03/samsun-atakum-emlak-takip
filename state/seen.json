@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:31:03.381Z",
+  "updatedAt": "2026-12-06T17:08:27.433Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -45192,6 +45192,38 @@
           "Net": "45 m²"
         },
         "transport": []
+      }
+    },
+    "20174971": {
+      "price": 17400,
+      "firstSeenAt": "2026-12-06T17:08:27.433Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.36113679268095,
+          "lng": 36.229138204952775
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "58 m²",
+          "Net": "52 m²"
+        },
+        "transport": [
+          "Semt Pazarına Yakın",
+          "Anayol",
+          "Hastaneye Yakın",
+          "Okula Yakın",
+          "Camiye Yakın",
+          "Tramvay",
+          "Dolmuş",
+          "Minibüs"
+        ]
       }
     }
   }
