@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T23:21:59.527Z",
+  "updatedAt": "2026-12-07T08:08:22.921Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -39754,7 +39754,7 @@
       }
     },
     "19957838": {
-      "price": 17000,
+      "price": 16750,
       "firstSeenAt": "2026-10-09T09:04:15.844Z",
       "detail": {
         "coordinates": {
@@ -44518,7 +44518,7 @@
       }
     },
     "20140919": {
-      "price": 22999,
+      "price": 21000,
       "firstSeenAt": "2026-11-26T15:15:04.899Z",
       "detail": {
         "coordinates": {
