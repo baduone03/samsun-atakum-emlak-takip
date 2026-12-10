@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T20:57:10.592Z",
+  "updatedAt": "2026-12-10T09:36:15.543Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -45347,6 +45347,52 @@
           "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
           "Brüt": "60 m²",
           "Net": "55 m²"
+        },
+        "transport": []
+      }
+    },
+    "20187219": {
+      "price": 20000,
+      "firstSeenAt": "2026-12-10T09:36:15.543Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.360392373078895,
+          "lng": 36.227932932713315
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "50 m²",
+          "Net": "45 m²"
+        },
+        "transport": []
+      }
+    },
+    "20188410": {
+      "price": 20000,
+      "firstSeenAt": "2026-12-10T09:36:15.543Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.356817417382814,
+          "lng": 36.227995631933595
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "100 m²",
+          "Net": "95 m²"
         },
         "transport": []
       }
