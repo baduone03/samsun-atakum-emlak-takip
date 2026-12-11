@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T09:36:15.543Z",
+  "updatedAt": "2026-12-11T03:26:37.631Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -44782,7 +44782,7 @@
       }
     },
     "20152704": {
-      "price": 19750,
+      "price": 20000,
       "firstSeenAt": "2026-11-30T22:34:25.399Z",
       "detail": {
         "coordinates": {
@@ -45393,6 +45393,29 @@
           "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
           "Brüt": "100 m²",
           "Net": "95 m²"
+        },
+        "transport": []
+      }
+    },
+    "20190121": {
+      "price": 26000,
+      "firstSeenAt": "2026-12-11T03:26:37.631Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.33505380557867,
+          "lng": 36.252544045697306
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Atakent Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "140 m²",
+          "Net": "120 m²"
         },
         "transport": []
       }
