@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T03:26:37.631Z",
+  "updatedAt": "2026-12-11T20:52:23.451Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -41903,7 +41903,7 @@
       }
     },
     "20034109": {
-      "price": 13850,
+      "price": 13800,
       "firstSeenAt": "2026-10-28T21:04:25.076Z",
       "detail": {
         "coordinates": {
@@ -43632,7 +43632,7 @@
       }
     },
     "20096649": {
-      "price": 16500,
+      "price": 16000,
       "firstSeenAt": "2026-11-14T10:29:10.962Z",
       "detail": {
         "coordinates": {
@@ -44677,7 +44677,7 @@
       }
     },
     "20147978": {
-      "price": 17000,
+      "price": 16500,
       "firstSeenAt": "2026-11-28T18:57:46.642Z",
       "detail": {
         "coordinates": {
@@ -45416,6 +45416,93 @@
           "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
           "Brüt": "140 m²",
           "Net": "120 m²"
+        },
+        "transport": []
+      }
+    },
+    "20192951": {
+      "price": 16500,
+      "firstSeenAt": "2026-12-11T20:52:23.451Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.3640219432101,
+          "lng": 36.22483492789901
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "55 m²",
+          "Net": "50 m²"
+        },
+        "transport": [
+          "Caddeye Yakın",
+          "Anayol",
+          "Hastaneye Yakın",
+          "Camiye Yakın",
+          "Tramvay",
+          "Dolmuş",
+          "Minibüs"
+        ]
+      }
+    },
+    "20193436": {
+      "price": 18500,
+      "firstSeenAt": "2026-12-11T20:52:23.451Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.36239421005151,
+          "lng": 36.2230431730847
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "55 m²",
+          "Net": "50 m²"
+        },
+        "transport": [
+          "Caddeye Yakın",
+          "Semt Pazarına Yakın",
+          "Anayol",
+          "Hastaneye Yakın",
+          "Okula Yakın",
+          "Camiye Yakın",
+          "Tramvay",
+          "Dolmuş",
+          "Minibüs"
+        ]
+      }
+    },
+    "20194180": {
+      "price": 2150000,
+      "firstSeenAt": "2026-12-11T20:52:23.451Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.354513029083584,
+          "lng": 36.228280337150586
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "55 m²",
+          "Net": "45 m²"
         },
         "transport": []
       }
