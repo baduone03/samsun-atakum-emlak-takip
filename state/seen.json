@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:05:02.899Z",
+  "updatedAt": "2026-12-13T02:53:52.531Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -37135,7 +37135,7 @@
       }
     },
     "19911294": {
-      "price": 17000,
+      "price": 16500,
       "firstSeenAt": "2026-09-28T15:28:04.972Z",
       "detail": {
         "coordinates": {
@@ -45551,6 +45551,67 @@
           "Net": "45 m²"
         },
         "transport": []
+      }
+    },
+    "20197229": {
+      "price": 12500,
+      "firstSeenAt": "2026-12-13T02:53:52.531Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.35703194376625,
+          "lng": 36.22679310854843
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "60 m²",
+          "Net": "50 m²"
+        },
+        "transport": [
+          "Caddeye Yakın",
+          "Semt Pazarına Yakın",
+          "Anayol",
+          "Hastaneye Yakın",
+          "Okula Yakın",
+          "Camiye Yakın",
+          "Tramvay",
+          "Minibüs"
+        ]
+      }
+    },
+    "20197359": {
+      "price": 20000,
+      "firstSeenAt": "2026-12-13T02:53:52.531Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.36224952823663,
+          "lng": 36.230565905570984
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "55 m²",
+          "Net": "50 m²"
+        },
+        "transport": [
+          "Semt Pazarına Yakın",
+          "Denize Sıfır",
+          "Hastaneye Yakın",
+          "Okula Yakın",
+          "Camiye Yakın"
+        ]
       }
     }
   }
