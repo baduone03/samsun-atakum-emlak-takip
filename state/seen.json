@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:40:00.526Z",
+  "updatedAt": "2026-12-14T07:53:00.488Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -41042,7 +41042,7 @@
       }
     },
     "19996787": {
-      "price": 23500,
+      "price": 23250,
       "firstSeenAt": "2026-10-19T13:28:15.142Z",
       "detail": {
         "coordinates": {
@@ -42880,7 +42880,7 @@
       }
     },
     "20070265": {
-      "price": 2140000,
+      "price": 2099000,
       "firstSeenAt": "2026-11-07T14:01:46.279Z",
       "detail": {
         "coordinates": {
@@ -43563,7 +43563,7 @@
       }
     },
     "20095887": {
-      "price": 19500,
+      "price": 18500,
       "firstSeenAt": "2026-11-14T10:29:10.962Z",
       "detail": {
         "coordinates": {
@@ -43829,7 +43829,7 @@
       }
     },
     "20100581": {
-      "price": 15500,
+      "price": 15000,
       "firstSeenAt": "2026-11-15T17:10:30.507Z",
       "detail": {
         "coordinates": {
@@ -44046,7 +44046,7 @@
       }
     },
     "20116008": {
-      "price": 27500,
+      "price": 26000,
       "firstSeenAt": "2026-11-20T11:43:01.500Z",
       "detail": {
         "coordinates": {
@@ -44225,7 +44225,7 @@
       }
     },
     "20123628": {
-      "price": 18250,
+      "price": 17250,
       "firstSeenAt": "2026-11-22T11:26:18.259Z",
       "detail": {
         "coordinates": {
@@ -44600,7 +44600,7 @@
       }
     },
     "20141927": {
-      "price": 17000,
+      "price": 16000,
       "firstSeenAt": "2026-11-27T08:31:17.007Z",
       "detail": {
         "coordinates": {
