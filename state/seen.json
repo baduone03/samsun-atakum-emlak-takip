@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T16:45:42.777Z",
+  "updatedAt": "2026-12-22T21:57:54.200Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -46090,6 +46090,29 @@
           "Dolmuş",
           "Minibüs"
         ]
+      }
+    },
+    "20233110": {
+      "price": 25000,
+      "firstSeenAt": "2026-12-22T21:57:54.200Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.355907359920415,
+          "lng": 36.23115724238046
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun.",
+          "Brüt": "103 m²",
+          "Net": "85 m²"
+        },
+        "transport": []
       }
     }
   }
