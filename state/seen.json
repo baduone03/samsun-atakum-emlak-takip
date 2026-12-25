@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T22:54:29.306Z",
+  "updatedAt": "2026-12-25T17:45:33.116Z",
   "listings": {
     "13385477": {
       "price": 16500,
@@ -46231,6 +46231,27 @@
         "coordinates": {
           "lat": 41.36319801754429,
           "lng": 36.221098170816866
+        },
+        "coordinatesExact": false,
+        "address": "Atakum - Körfez Mahallesi",
+        "specs": {
+          "1": "Gayrimenkul hakkında gerekli bilgiyi edindikten sonra görmeye gidin.",
+          "2": "Tanımadığınız şahıslara kesinlikle para göndermeyin.",
+          "3": "TC kimlik numarası veya cep telefonu vasıtasıyla yapılması istenen para transferlerini yapmayın.",
+          "4": "Satın alacağınız veya kiralayacağınız gayrimenkülü görmeden kesinlikle kapora vermeyin.",
+          "5": "Yaptığınız her ödemenin dekontunu veya ödemeyle ilgili belgeyi mutlaka saklayın.",
+          "6": "Satış veya kiralama sözleşmesinin her maddesini dikkatlice okuyun."
+        },
+        "transport": []
+      }
+    },
+    "20242824": {
+      "price": 2099999,
+      "firstSeenAt": "2026-12-25T17:45:33.116Z",
+      "detail": {
+        "coordinates": {
+          "lat": 41.36764797789376,
+          "lng": 36.22462965552522
         },
         "coordinatesExact": false,
         "address": "Atakum - Körfez Mahallesi",
